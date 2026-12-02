@@ -1,0 +1,41 @@
+.not-found {
+  min-height: 70vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  padding: 80px 24px;
+  text-align: center;
+  background: radial-gradient(ellipse at 50% 0%, rgba(255, 48, 48, 0.14), transparent 60%), #080808;
+}
+.not-found-code {
+  font-family: "Poppins", sans-serif;
+  font-size: clamp(90px, 18vw, 180px);
+  font-weight: 800;
+  line-height: 1;
+  background: linear-gradient(180deg, #ff7777, #b90000);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+.not-found h1 {
+  font-family: "Poppins", sans-serif;
+  font-size: clamp(24px, 4vw, 38px);
+  font-weight: 700;
+  letter-spacing: -0.5px;
+  color: #fff;
+}
+.not-found-text { max-width: 460px; color: #b9a2a2; line-height: 1.7; }
+.not-found-actions { display: flex; flex-wrap: wrap; gap: 14px 22px; align-items: center; justify-content: center; margin-top: 10px; }
+.not-found-btn {
+  display: inline-flex; align-items: center; gap: 12px;
+  padding: 13px 24px; border-radius: 40px;
+  background: linear-gradient(110deg, #ff2929, #b90000);
+  color: #fff; font-weight: 600; text-decoration: none;
+  box-shadow: 0 0 22px rgba(255, 25, 25, 0.25);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.not-found-btn:hover { transform: translateY(-3px); box-shadow: 0 0 30px rgba(255, 25, 25, 0.45); }
+.not-found-link { color: #d7cece; text-decoration: none; font-weight: 500; }
+.not-found-link:hover { color: #ff4444; }
