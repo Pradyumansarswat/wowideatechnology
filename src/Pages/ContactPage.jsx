@@ -308,12 +308,14 @@ function ContactPage() {
                   </div>
                   <div>
                     <h3>E-mail</h3>
-                    <a href={`mailto:${EMAIL_PRIMARY}`}>
-                      {EMAIL_PRIMARY}
-                    </a>
-                    <a href={`mailto:${EMAIL_SECONDARY}`}>
-                      {EMAIL_SECONDARY}
-                    </a>
+                    <div className="wc-email-links">
+                      <a href={`mailto:${EMAIL_PRIMARY}`}>
+                        {EMAIL_PRIMARY}
+                      </a>
+                      <a href={`mailto:${EMAIL_SECONDARY}`}>
+                        {EMAIL_SECONDARY}
+                      </a>
+                    </div>
                     <span>Send us your requirements</span>
                   </div>
                 </div>

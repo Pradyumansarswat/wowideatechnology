@@ -292,6 +292,25 @@
   color: #ff4040;
 }
 
+.wc-email-links {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  min-width: 0;
+}
+
+.wc-email-links a {
+  display: block;
+  max-width: 100%;
+  white-space: normal;
+  word-break: break-word;
+  line-height: 1.55;
+}
+
+.wc-email-links a + a {
+  margin-top: 3px;
+}
+
 .wc-detail-item > div:last-child > span {
   display: block;
   color: #777;
@@ -1079,6 +1098,15 @@ a {
   .wc-contact-grid {
     grid-template-columns: 1fr;
     gap: 55px;
+  }
+
+  .wc-contact-details {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .wc-address-item {
+    grid-column: auto;
   }
 
   .wc-map-wrapper {
