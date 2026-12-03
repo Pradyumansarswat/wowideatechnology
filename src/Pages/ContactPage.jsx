@@ -24,6 +24,12 @@ import {
 
 import "./ContactPage.css";
 import Seo, { breadcrumbLd } from "../Components/Seo";
+import {
+  PHONE_DISPLAY,
+  PHONE_LINK,
+  EMAIL_PRIMARY,
+  EMAIL_SECONDARY,
+} from "../config/site";
 
 const companyAddress =
   "Wowidea Technology, Second Floor, Unnati Tower, S 222, 2nd Floor, Central Spine, Vidyadhar Nagar, Jaipur, Rajasthan 302039";
@@ -291,7 +297,7 @@ function ContactPage() {
                   </div>
                   <div>
                     <h3>Phone</h3>
-                    <a href="tel:+91XXXXXXXXXX">+91 XXXXXXXXXX</a>
+                    <a href={`tel:${PHONE_LINK}`}>{PHONE_DISPLAY}</a>
                     <span>Call us for enquiries</span>
                   </div>
                 </div>
@@ -302,8 +308,11 @@ function ContactPage() {
                   </div>
                   <div>
                     <h3>E-mail</h3>
-                    <a href="mailto:YOUR_EMAIL@example.com">
-                      YOUR_EMAIL@example.com
+                    <a href={`mailto:${EMAIL_PRIMARY}`}>
+                      {EMAIL_PRIMARY}
+                    </a>
+                    <a href={`mailto:${EMAIL_SECONDARY}`}>
+                      {EMAIL_SECONDARY}
                     </a>
                     <span>Send us your requirements</span>
                   </div>

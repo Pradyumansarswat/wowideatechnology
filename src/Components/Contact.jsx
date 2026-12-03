@@ -17,6 +17,12 @@ import {
 } from "react-icons/fa";
 
 import Reveal from "./Reveal";
+import {
+  PHONE_DISPLAY,
+  PHONE_LINK,
+  EMAIL_PRIMARY,
+  EMAIL_SECONDARY,
+} from "../config/site";
 import "./Contact.css";
 
 const initialForm = {
@@ -252,25 +258,36 @@ function Contact() {
               </p>
 
               <div className="contact-details">
-                <a href="mailto:hello@wowidea.com" className="contact-detail">
+                <a href={`mailto:${EMAIL_PRIMARY}`} className="contact-detail">
                   <div className="contact-detail-icon">
                     <FaEnvelope />
                   </div>
 
                   <div>
                     <span>Email Us</span>
-                    <h4>hello@wowidea.com</h4>
+                    <h4>{EMAIL_PRIMARY}</h4>
                   </div>
                 </a>
 
-                <a href="tel:+910000000000" className="contact-detail">
+                <a href={`mailto:${EMAIL_SECONDARY}`} className="contact-detail">
+                  <div className="contact-detail-icon">
+                    <FaEnvelope />
+                  </div>
+
+                  <div>
+                    <span>Alternate Email</span>
+                    <h4>{EMAIL_SECONDARY}</h4>
+                  </div>
+                </a>
+
+                <a href={`tel:${PHONE_LINK}`} className="contact-detail">
                   <div className="contact-detail-icon">
                     <FaPhoneAlt />
                   </div>
 
                   <div>
                     <span>Call Us</span>
-                    <h4>+91 00000 00000</h4>
+                    <h4>{PHONE_DISPLAY}</h4>
                   </div>
                 </a>
 
@@ -569,7 +586,7 @@ function Contact() {
               <h3>Ready to Grow Your Business?</h3>
             </div>
 
-            <a href="mailto:hello@wowidea.com">
+            <a href={`mailto:${EMAIL_PRIMARY}`}>
               Let's Talk <FaArrowRight />
             </a>
           </div>

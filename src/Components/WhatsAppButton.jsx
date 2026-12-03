@@ -1,10 +1,11 @@
 
 import React from "react";
 import { FaWhatsapp } from "react-icons/fa";
+import { PHONE_LINK } from "../config/site";
 import "./WhatsAppButton.css";
 
 const WhatsAppButton = () => {
-  const phoneNumber = "919XXXXXXXXX";
+  const phoneNumber = PHONE_LINK.replace(/^\+/, "");
 
   const message = "Hello WowIdea Team! I want to know more about your services.";
 

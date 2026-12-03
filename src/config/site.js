@@ -9,3 +9,8 @@ export const DEFAULT_TITLE = "WowIdea Technology | Digital Marketing & Web Devel
 export const DEFAULT_DESCRIPTION =
   "WowIdea Technology helps businesses grow with digital marketing, social media marketing, and professional web development solutions.";
 export const OG_IMAGE = `${SITE_URL}/og-image.png`;
+
+export const PHONE_DISPLAY = "+91 91166 66185";
+export const PHONE_LINK = "+919116666185";
+export const EMAIL_PRIMARY = "hr@wowidea.in";
+export const EMAIL_SECONDARY = "nandanpareek.india@gmail.com";

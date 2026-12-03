@@ -11,6 +11,12 @@ import {
   FaMapMarkerAlt,
 } from "react-icons/fa";
 import { Link } from "react-router-dom";
+import {
+  PHONE_DISPLAY,
+  PHONE_LINK,
+  EMAIL_PRIMARY,
+  EMAIL_SECONDARY,
+} from "../config/site";
 import "./Footer.css";
 
 const Footer = () => {
@@ -156,14 +162,19 @@ const Footer = () => {
               amazing.
             </p>
 
-            <a href="mailto:hello@wowidea.com">
+            <a href={`mailto:${EMAIL_PRIMARY}`}>
               <FaEnvelope />
-              hello@wowidea.com
+              {EMAIL_PRIMARY}
             </a>
 
-            <a href="tel:+910000000000">
+            <a href={`mailto:${EMAIL_SECONDARY}`}>
+              <FaEnvelope />
+              {EMAIL_SECONDARY}
+            </a>
+
+            <a href={`tel:${PHONE_LINK}`}>
               <FaPhoneAlt />
-              +91 00000 00000
+              {PHONE_DISPLAY}
             </a>
 
             <a
